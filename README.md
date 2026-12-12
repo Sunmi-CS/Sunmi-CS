@@ -1,17 +1,7 @@
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0f172a,100:164e63&height=240&section=header&text=Sunmi&fontSize=72&fontColor=f1f5f9&fontAlignY=42&desc=Software%20Developer%20%C2%B7%20TECSUP&descSize=20&descColor=67e8f9&descAlignY=64&animation=twinkling" width="100%"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Software+Development+Student;Full+Stack+Developer+in+the+making;Web+%26+Mobile+Applications;Always+learning%2C+always+building" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=TU_USUARIO&label=Profile%20Views&color=0891b2&style=flat-square&labelColor=0f172a)
-![Followers](https://img.shields.io/github/followers/TU_USUARIO?label=Followers&style=flat-square&logo=github&color=0891b2&labelColor=0f172a)
-![TECSUP](https://img.shields.io/badge/TECSUP-Student-0891b2?style=flat-square&labelColor=0f172a)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=150&section=header&text=Sunmi&fontSize=56&fontColor=f1f5f9&fontAlignY=45&desc=Software%20Developer%20%C2%B7%20TECSUP&descSize=16&descColor=67e8f9&descAlignY=72" width="100%"/>
 
 </div>
 
@@ -114,16 +104,12 @@ I enjoy working on **frontend and backend development**, **database management**
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=38bdf8&text_color=cbd5e1&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&langs_count=8" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sunmi-CS&show_icons=true&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=38bdf8&text_color=cbd5e1&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunmi-CS&layout=compact&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&langs_count=8" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&hide_border=true&background=0f172a&ring=22d3ee&fire=38bdf8&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=nord&no-frame=true&no-bg=true&margin-w=12&column=7" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sunmi-CS&hide_border=true&background=0f172a&ring=22d3ee&fire=38bdf8&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b" />
 
 </div>
 
@@ -137,15 +123,12 @@ I enjoy working on **frontend and backend development**, **database management**
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/TU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://TU_PORTAFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/sunmi-casa%C3%B1o-su%C3%A1rez-17ab22346"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:sunmicasano@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/Sunmi-CS"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br/><br/>
 
 <sub><i>Always learning, building and improving through code.</i></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0f172a,100:164e63&height=100&section=footer&animation=twinkling" width="100%"/>
 
 </div>
