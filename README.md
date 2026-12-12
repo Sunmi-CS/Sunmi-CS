@@ -1,7 +1,7 @@
 <!-- ═══════════════════ BANNER ═══════════════════ -->
 <div align="center">
 
-<img src="./Binary_Cat_Developer_Banner.png" alt="Hi, I'm Sunmi - Full-Stack Developer & UI/UX Designer" width="100%"/>
+<img src="./Binary%20Cat%20Developer%20Banner.png" alt="Hi, I'm Sunmi - Full-Stack Developer & UI/UX Designer" width="100%"/>
 
 <a href="https://github.com/Sunmi-CS">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=34D399&center=true&vCenter=true&width=820&height=45&lines=Full-Stack+Developer;Software+Design+%26+Development+-+TECSUP;Frontend+%26+Backend+Development;UI%2FUX+Design;Web+%26+Mobile+Applications;Software+Integration;Database+Management;Agile+Methodologies" alt="Typing SVG" />
