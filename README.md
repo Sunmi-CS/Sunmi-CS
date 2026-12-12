@@ -121,16 +121,21 @@ I enjoy working on **frontend and backend development**, **database management**
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1220,50:10b981,100:0b1220&height=2" width="100%"/>
 
 <!-- ═══════════════════ CONTACT ═══════════════════ -->
+
 <h2>
-  <img src="https://api.iconify.design/lucide/mail.svg?color=%2334d399" width="26" align="center"/>
-  &nbsp;Connect with Me
+<img src="https://api.iconify.design/lucide/mail.svg?color=%2334d399" width="26" align="center"/>
+&nbsp;Connect with Me
 </h2>
 
+<p>
 <img src="https://api.iconify.design/lucide/mail.svg?color=%2334d399" width="18" align="center"/>
 &nbsp;<a href="mailto:sunmicasano@gmail.com">sunmicasano@gmail.com</a>
+</p>
 
+<p>
 <img src="https://api.iconify.design/lucide/linkedin.svg?color=%2334d399" width="18" align="center"/>
 &nbsp;<a href="https://www.linkedin.com/in/sunmi-casano-suarez-17ab22346/">in/sunmi-casano-suarez-17ab22346</a>
+</p>
 
 <br/>
 
