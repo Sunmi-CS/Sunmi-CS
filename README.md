@@ -1,7 +1,11 @@
-<!-- ═══════════════════ HEADER ═══════════════════ -->
+<!-- ═══════════════════ BANNER ═══════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=150&section=header&text=Sunmi&fontSize=56&fontColor=f1f5f9&fontAlignY=45&desc=Software%20Developer%20%C2%B7%20TECSUP&descSize=16&descColor=67e8f9&descAlignY=72" width="100%"/>
+<img src="./Binary_Cat_Developer_Banner.png" alt="Hi, I'm Sunmi - Full-Stack Developer & UI/UX Designer" width="100%"/>
+
+<a href="https://github.com/Sunmi-CS">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=34D399&center=true&vCenter=true&width=820&height=45&lines=Full-Stack+Developer;Software+Design+%26+Development+-+TECSUP;Frontend+%26+Backend+Development;UI%2FUX+Design;Web+%26+Mobile+Applications;Software+Integration;Database+Management;Agile+Methodologies" alt="Typing SVG" />
+</a>
 
 </div>
 
@@ -9,7 +13,7 @@
 
 <!-- ═══════════════════ ABOUT ═══════════════════ -->
 <h2>
-  <img src="https://api.iconify.design/lucide/user-round.svg?color=%2322d3ee" width="26" align="center"/>
+  <img src="https://api.iconify.design/lucide/user-round.svg?color=%2334d399" width="26" align="center"/>
   &nbsp;About Me
 </h2>
 
@@ -20,115 +24,116 @@ I enjoy working on **frontend and backend development**, **database management**
 <table>
   <tr>
     <td width="50%">
-      <img src="https://api.iconify.design/lucide/layers.svg?color=%2322d3ee" width="18" align="center"/>
+      <img src="https://api.iconify.design/lucide/layers.svg?color=%2334d399" width="18" align="center"/>
       &nbsp;<b>Full Stack Development</b>
     </td>
     <td width="50%">
-      <img src="https://api.iconify.design/lucide/globe.svg?color=%2322d3ee" width="18" align="center"/>
+      <img src="https://api.iconify.design/lucide/globe.svg?color=%2334d399" width="18" align="center"/>
       &nbsp;<b>Web application development</b>
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://api.iconify.design/lucide/smartphone.svg?color=%2322d3ee" width="18" align="center"/>
+      <img src="https://api.iconify.design/lucide/smartphone.svg?color=%2334d399" width="18" align="center"/>
       &nbsp;<b>Mobile application development</b>
     </td>
     <td>
-      <img src="https://api.iconify.design/lucide/database.svg?color=%2322d3ee" width="18" align="center"/>
+      <img src="https://api.iconify.design/lucide/database.svg?color=%2334d399" width="18" align="center"/>
       &nbsp;<b>Relational &amp; non-relational databases</b>
     </td>
   </tr>
   <tr>
     <td colspan="2">
-      <img src="https://api.iconify.design/lucide/rocket.svg?color=%2322d3ee" width="18" align="center"/>
+      <img src="https://api.iconify.design/lucide/rocket.svg?color=%2334d399" width="18" align="center"/>
       &nbsp;<b>Always learning and improving my skills</b>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:0891b2,100:0f172a&height=2" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1220,50:10b981,100:0b1220&height=2" width="100%"/>
 
 <!-- ═══════════════════ TECH STACK ═══════════════════ -->
 <h2>
-  <img src="https://api.iconify.design/lucide/wrench.svg?color=%2322d3ee" width="26" align="center"/>
+  <img src="https://api.iconify.design/lucide/wrench.svg?color=%2334d399" width="26" align="center"/>
   &nbsp;Tech Stack
 </h2>
 
-<div align="center">
+<table>
+  <tr>
+    <td width="200">
+      <img src="https://api.iconify.design/lucide/palette.svg?color=%2334d399" width="18" align="center"/>
+      &nbsp;<b>Frontend</b>
+    </td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://api.iconify.design/lucide/server.svg?color=%2334d399" width="18" align="center"/>
+      &nbsp;<b>Backend</b>
+    </td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet,java,spring,python&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://api.iconify.design/lucide/smartphone.svg?color=%2334d399" width="18" align="center"/>
+      &nbsp;<b>Mobile</b>
+    </td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://api.iconify.design/lucide/database.svg?color=%2334d399" width="18" align="center"/>
+      &nbsp;<b>Databases</b>
+    </td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase&theme=dark" />
+      <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+      <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://api.iconify.design/lucide/blocks.svg?color=%2334d399" width="18" align="center"/>
+      &nbsp;<b>ORM &amp; Data Access</b>
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+      <img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://api.iconify.design/lucide/hammer.svg?color=%2334d399" width="18" align="center"/>
+      &nbsp;<b>Tools</b>
+    </td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,figma,docker&theme=dark" />
+    </td>
+  </tr>
+</table>
 
-<h4>
-  <img src="https://api.iconify.design/lucide/palette.svg?color=%2367e8f9" width="18" align="center"/>
-  &nbsp;Frontend
-</h4>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap&theme=dark" />
-
-<h4>
-  <img src="https://api.iconify.design/lucide/server.svg?color=%2367e8f9" width="18" align="center"/>
-  &nbsp;Backend
-</h4>
-<img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet,java,spring,python&theme=dark" />
-
-<h4>
-  <img src="https://api.iconify.design/lucide/smartphone.svg?color=%2367e8f9" width="18" align="center"/>
-  &nbsp;Mobile
-</h4>
-<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=dark" />
-
-<h4>
-  <img src="https://api.iconify.design/lucide/database.svg?color=%2367e8f9" width="18" align="center"/>
-  &nbsp;Databases
-</h4>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase&theme=dark" />
-<br/>
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-
-<h4>
-  <img src="https://api.iconify.design/lucide/hammer.svg?color=%2367e8f9" width="18" align="center"/>
-  &nbsp;Tools &amp; Technologies
-</h4>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,figma,docker&theme=dark" />
-<br/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:0891b2,100:0f172a&height=2" width="100%"/>
-
-<!-- ═══════════════════ STATS ═══════════════════ -->
-<h2>
-  <img src="https://api.iconify.design/lucide/chart-column.svg?color=%2322d3ee" width="26" align="center"/>
-  &nbsp;GitHub Statistics
-</h2>
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sunmi-CS&show_icons=true&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=38bdf8&text_color=cbd5e1&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunmi-CS&layout=compact&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&langs_count=8" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sunmi-CS&hide_border=true&background=0f172a&ring=22d3ee&fire=38bdf8&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:0891b2,100:0f172a&height=2" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1220,50:10b981,100:0b1220&height=2" width="100%"/>
 
 <!-- ═══════════════════ CONTACT ═══════════════════ -->
 <h2>
-  <img src="https://api.iconify.design/lucide/mail.svg?color=%2322d3ee" width="26" align="center"/>
+  <img src="https://api.iconify.design/lucide/mail.svg?color=%2334d399" width="26" align="center"/>
   &nbsp;Connect with Me
 </h2>
 
+<img src="https://api.iconify.design/lucide/mail.svg?color=%2334d399" width="18" align="center"/>
+&nbsp;<a href="mailto:sunmicasano@gmail.com">sunmicasano@gmail.com</a>
+
+<img src="https://api.iconify.design/lucide/linkedin.svg?color=%2334d399" width="18" align="center"/>
+&nbsp;<a href="https://www.linkedin.com/in/sunmi-casano-suarez-17ab22346/">in/sunmi-casano-suarez-17ab22346</a>
+
+<br/>
+
 <div align="center">
-
-<a href="https://www.linkedin.com/in/sunmi-casa%C3%B1o-su%C3%A1rez-17ab22346"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:sunmicasano@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/Sunmi-CS"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<br/><br/>
-
 <sub><i>Always learning, building and improving through code.</i></sub>
-
 </div>
