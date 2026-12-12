@@ -1,64 +1,102 @@
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=230&section=header&text=Sunmi&fontSize=80&fontAlignY=38&desc=Software%20Developer%20%7C%20TECSUP&descAlignY=60&descSize=22&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0f172a,100:164e63&height=240&section=header&text=Sunmi&fontSize=72&fontColor=f1f5f9&fontAlignY=42&desc=Software%20Developer%20%C2%B7%20TECSUP&descSize=20&descColor=67e8f9&descAlignY=64&animation=twinkling" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&multiline=false&width=650&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+Software+Development+Student;%F0%9F%8C%90+Full+Stack+Developer+in+the+making;%F0%9F%93%B1+Web+%26+Mobile+Apps+Enthusiast;%F0%9F%9A%80+Always+learning%2C+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Software+Development+Student;Full+Stack+Developer+in+the+making;Web+%26+Mobile+Applications;Always+learning%2C+always+building" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=TU_USUARIO&label=Profile%20Views&color=8b5cf6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/TU_USUARIO?label=Followers&style=for-the-badge&logo=github&color=6366f1&labelColor=1e1b4b)
-![TECSUP](https://img.shields.io/badge/TECSUP-Student-ec4899?style=for-the-badge&logo=graduation-cap&logoColor=white&labelColor=1e1b4b)
+![Profile Views](https://komarev.com/ghpvc/?username=TU_USUARIO&label=Profile%20Views&color=0891b2&style=flat-square&labelColor=0f172a)
+![Followers](https://img.shields.io/github/followers/TU_USUARIO?label=Followers&style=flat-square&logo=github&color=0891b2&labelColor=0f172a)
+![TECSUP](https://img.shields.io/badge/TECSUP-Student-0891b2?style=flat-square&labelColor=0f172a)
 
 </div>
 
 <br/>
 
 <!-- ═══════════════════ ABOUT ═══════════════════ -->
-## 👋 &nbsp;About Me
+<h2>
+  <img src="https://api.iconify.design/lucide/user-round.svg?color=%2322d3ee" width="26" align="center"/>
+  &nbsp;About Me
+</h2>
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding"/>
-
-Hi there! I'm a **Software Development student at TECSUP** passionate about building applications and digital solutions that make a difference.
+I'm a **Software Development student at TECSUP**, passionate about building applications and digital solutions that make a difference.
 
 I enjoy working on **frontend and backend development**, **database management**, **API integration**, and exploring new technologies.
 
-<br/>
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://api.iconify.design/lucide/layers.svg?color=%2322d3ee" width="18" align="center"/>
+      &nbsp;<b>Full Stack Development</b>
+    </td>
+    <td width="50%">
+      <img src="https://api.iconify.design/lucide/globe.svg?color=%2322d3ee" width="18" align="center"/>
+      &nbsp;<b>Web application development</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://api.iconify.design/lucide/smartphone.svg?color=%2322d3ee" width="18" align="center"/>
+      &nbsp;<b>Mobile application development</b>
+    </td>
+    <td>
+      <img src="https://api.iconify.design/lucide/database.svg?color=%2322d3ee" width="18" align="center"/>
+      &nbsp;<b>Relational &amp; non-relational databases</b>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="https://api.iconify.design/lucide/rocket.svg?color=%2322d3ee" width="18" align="center"/>
+      &nbsp;<b>Always learning and improving my skills</b>
+    </td>
+  </tr>
+</table>
 
-| 🎯 &nbsp;What I'm into | |
-|:--|:--|
-| 💻 | **Full Stack Development** |
-| 🌐 | **Web application development** |
-| 📱 | **Mobile application development** |
-| 🗄️ | **Relational & non-relational databases** |
-| 🚀 | **Always learning and improving my skills** |
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:0891b2,100:0f172a&height=2" width="100%"/>
 
 <!-- ═══════════════════ TECH STACK ═══════════════════ -->
-## 🛠️ &nbsp;Tech Stack
+<h2>
+  <img src="https://api.iconify.design/lucide/wrench.svg?color=%2322d3ee" width="26" align="center"/>
+  &nbsp;Tech Stack
+</h2>
 
 <div align="center">
 
-### 🎨 Frontend
+<h4>
+  <img src="https://api.iconify.design/lucide/palette.svg?color=%2367e8f9" width="18" align="center"/>
+  &nbsp;Frontend
+</h4>
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap&theme=dark" />
 
-### ⚙️ Backend
+<h4>
+  <img src="https://api.iconify.design/lucide/server.svg?color=%2367e8f9" width="18" align="center"/>
+  &nbsp;Backend
+</h4>
 <img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet,java,spring,python&theme=dark" />
 
-### 📱 Mobile
+<h4>
+  <img src="https://api.iconify.design/lucide/smartphone.svg?color=%2367e8f9" width="18" align="center"/>
+  &nbsp;Mobile
+</h4>
 <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=dark" />
 
-### 🗄️ Databases
+<h4>
+  <img src="https://api.iconify.design/lucide/database.svg?color=%2367e8f9" width="18" align="center"/>
+  &nbsp;Databases
+</h4>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase&theme=dark" />
 <br/>
 <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 
-### 🔧 Tools & Technologies
+<h4>
+  <img src="https://api.iconify.design/lucide/hammer.svg?color=%2367e8f9" width="18" align="center"/>
+  &nbsp;Tools &amp; Technologies
+</h4>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,figma,docker&theme=dark" />
 <br/>
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
@@ -66,42 +104,48 @@ I enjoy working on **frontend and backend development**, **database management**
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:0891b2,100:0f172a&height=2" width="100%"/>
 
 <!-- ═══════════════════ STATS ═══════════════════ -->
-## 📊 &nbsp;GitHub Statistics
+<h2>
+  <img src="https://api.iconify.design/lucide/chart-column.svg?color=%2322d3ee" width="26" align="center"/>
+  &nbsp;GitHub Statistics
+</h2>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&langs_count=8" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=38bdf8&text_color=cbd5e1&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&langs_count=8" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=radical&hide_border=true&background=0d1117" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&hide_border=true&background=0f172a&ring=22d3ee&fire=38bdf8&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=radical&no-frame=true&no-bg=true&margin-w=12&column=7" />
+<img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=nord&no-frame=true&no-bg=true&margin-w=12&column=7" />
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:0891b2,100:0f172a&height=2" width="100%"/>
 
 <!-- ═══════════════════ CONTACT ═══════════════════ -->
-## 📫 &nbsp;Connect with Me
+<h2>
+  <img src="https://api.iconify.design/lucide/mail.svg?color=%2322d3ee" width="26" align="center"/>
+  &nbsp;Connect with Me
+</h2>
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/TU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://TU_PORTAFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://TU_PORTAFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 <br/><br/>
 
-> ✨ *"Always learning, building and improving through code."* ✨
+<sub><i>Always learning, building and improving through code.</i></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0f172a,100:164e63&height=100&section=footer&animation=twinkling" width="100%"/>
 
 </div>
