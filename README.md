@@ -121,26 +121,19 @@ I enjoy working on **frontend and backend development**, **database management**
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1220,50:10b981,100:0b1220&height=2" width="100%"/>
 
 <!-- ═══════════════════ CONTACT ═══════════════════ -->
-
 <h2>
-<img src="https://api.iconify.design/lucide/user-round.svg?color=%2334d399" width="26" align="center"/>
-&nbsp;Connect with Me
+  <img src="https://api.iconify.design/lucide/mail.svg?color=%2334d399" width="26" align="center"/>
+  &nbsp;Connect with Me
 </h2>
 
-<p>
-<img src="https://api.iconify.design/lucide/mail.svg?color=%2334d399" width="18" align="center"/>
-&nbsp;<a href="mailto:sunmicasano@gmail.com">sunmicasano@gmail.com</a>
-</p>
-
-<p>
-<img src="https://api.iconify.design/lucide/linkedin.svg?color=%2334d399" width="18" align="center"/>
-&nbsp;<a href="https://www.linkedin.com/in/sunmi-casano-suarez-17ab22346/">in/sunmi-casano-suarez-17ab22346</a>
-</p>
-
-<br/>
-
 <div align="center">
+
+<a href="https://www.linkedin.com/in/sunmi-casano-suarez-17ab22346/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-8b5cf6?style=flat-square&labelColor=555555" alt="LinkedIn"/></a>
+<a href="mailto:sunmicasano@gmail.com"><img src="https://img.shields.io/badge/GMAIL-SAY%20HI-ff0000?style=flat-square&labelColor=555555&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<img src="https://komarev.com/ghpvc/?username=Sunmi-CS&label=PROFILE%20VIEWS&color=8b5cf6&style=flat-square" alt="Profile Views"/>
+
+<br/><br/>
+
 <sub><i>Always learning, building and improving through code.</i></sub>
-</div><div align="center">
-<sub><i>Always learning, building and improving through code.</i></sub>
+
 </div>
