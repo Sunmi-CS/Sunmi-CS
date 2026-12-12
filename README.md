@@ -123,7 +123,7 @@ I enjoy working on **frontend and backend development**, **database management**
 <!-- ═══════════════════ CONTACT ═══════════════════ -->
 
 <h2>
-<img src="https://api.iconify.design/lucide/mail.svg?color=%2334d399" width="26" align="center"/>
+<img src="https://api.iconify.design/lucide/user-round.svg?color=%2334d399" width="26" align="center"/>
 &nbsp;Connect with Me
 </h2>
 
@@ -140,5 +140,7 @@ I enjoy working on **frontend and backend development**, **database management**
 <br/>
 
 <div align="center">
+<sub><i>Always learning, building and improving through code.</i></sub>
+</div><div align="center">
 <sub><i>Always learning, building and improving through code.</i></sub>
 </div>
